@@ -29,17 +29,17 @@
   --radius-lg: 8px;
   --rail-gap: 2px;
   --rail-radius: var(--radius);
-  --rail-bg: var(--container-color);
+  --rail-bg: var(--things-rail);
   --rail-icon: var(--text-secondary);
   --rail-hover-bg: var(--hover-bg);
   --rail-hover-icon: var(--title-color);
-  --rail-active-bg: var(--things-chip);
+  --rail-active-bg: var(--things-rail-active);
   --rail-active-icon: var(--title-color);
   --rail-border: transparent;
   --launcher-bg: var(--tab-bar-bg);
   --launcher-icon: var(--rail-icon);
   --launcher-hover-bg: var(--rail-hover-bg);
-  --launcher-active-bg: var(--rail-active-bg);
+  --launcher-active-bg: var(--things-chip);
   --sidebar-bg: var(--container-color);
   --sidebar-header-bg: var(--container-color);
   --sidebar-header-text: var(--text-secondary);
@@ -239,6 +239,8 @@
   --body-color: #ececef;
   --things-elevated: #ffffff;
   --things-chip: #e4e4e8;
+  --things-rail: #eaeaed;
+  --things-rail-active: #ffffff;
   --container-color-alt-transparent: color-mix(in srgb, #ffffff 88%, transparent);
   --title-color: #1d1d1f;
   --button-contrast-text: #ffffff;
@@ -312,6 +314,8 @@
   --body-color: #2b2c30;
   --things-elevated: #28292d;
   --things-chip: #2e2f33;
+  --things-rail: #111214;
+  --things-rail-active: #2b2c30;
   --container-color-alt-transparent: color-mix(in srgb, #1f2023 88%, transparent);
   --title-color: #f2f2f4;
   --button-contrast-text: #1f2023;
