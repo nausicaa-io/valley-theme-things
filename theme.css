@@ -390,3 +390,7 @@
 [data-design-theme='things'] :is(.markdown-body, .md-box) table:not(.base-data-table) :is(th, td) { border-width: 0 0 1px; }
 
 [data-design-theme='things'] :is(.markdown-body, .md-box) table:not(.base-data-table) th { border-bottom-color: var(--border-medium); }
+
+:where([data-design-theme='things']) .settings-nav-item.active { background: var(--things-chip); }
+
+:where([data-design-theme='things']) .settings-nav-parent-row:has(> .settings-nav-item.active) { background: var(--things-chip); }
