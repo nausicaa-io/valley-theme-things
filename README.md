@@ -49,11 +49,11 @@ Plugin pages, sidebars and controls take the theme's greys, type, blue accent an
 ## Neutral greys in Light and Dark
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/settings.png">
-  <img src="gallery/light/settings.png" alt="The Themes page in Settings with this theme selected, in light grey and white with blue switches.">
+  <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/modes.png">
+  <img src="gallery/light/modes.png" alt="The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.">
 </picture>
 
-Light puts a white page on soft grey chrome; Dark uses neutral greys rather than tinted blues, and blue buttons carry dark text there. Things follows the app's Light/Dark appearance, which you switch in the status bar, and marks the selected row, here in Settings, with a soft grey chip instead of a blue fill.
+Light puts a white page on soft grey chrome; Dark uses neutral greys rather than tinted blues, and blue buttons carry dark text there. Things follows the app's Light/Dark appearance, which you switch in the status bar, and marks selected rows with a soft grey chip instead of a blue fill.
 
 ## What the theme includes
 

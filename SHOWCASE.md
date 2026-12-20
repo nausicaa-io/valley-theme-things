@@ -1,5 +1,7 @@
 # Things
 
+## Neutral, calm and almost borderless
+
 Write and plan on a quiet paper-white page: neutral greys, one calm blue for checkboxes and links, and almost no borders, in Light and Dark.
 
 ![A weekly review note with a checklist, a small table and a tip, open beside the file tree in a white, quiet window.](gallery/dark/note.png)
@@ -20,9 +22,9 @@ Plugin pages, sidebars and controls take the theme's greys, type, blue accent an
 
 ## Neutral greys in Light and Dark
 
-![The Themes page in Settings with this theme selected, in light grey and white with blue switches.](gallery/dark/settings.png)
+![The same note in Dark and Light, split diagonally: Dark on the left, Light on the right.](gallery/dark/modes.png)
 
-Light puts a white page on soft grey chrome; Dark uses neutral greys rather than tinted blues, and blue buttons carry dark text there. Things follows the app's Light/Dark appearance, which you switch in the status bar, and marks the selected row, here in Settings, with a soft grey chip instead of a blue fill.
+Light puts a white page on soft grey chrome; Dark uses neutral greys rather than tinted blues, and blue buttons carry dark text there. Things follows the app's Light/Dark appearance, which you switch in the status bar, and marks selected rows with a soft grey chip instead of a blue fill.
 
 ## What the theme includes
 
