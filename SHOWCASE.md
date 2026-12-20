@@ -16,7 +16,7 @@ In editing mode the caret, selection and checkboxes are blue, and code sits on a
 
 ## Plugins in the same quiet frame
 
-![A week of studio events in an hour grid, with a quiet grey frame around it.](gallery/dark/calendar.png)
+![A week of plans and focus blocks in an hour grid, with a quiet grey frame around it.](gallery/dark/calendar.png)
 
 Plugin pages, sidebars and controls take the theme's greys, type, blue accent and small corners, so a plugin such as Calendar sits in the same frame as your notes. Panes are set apart by tone instead of lines.
 

@@ -41,7 +41,7 @@ In editing mode the caret, selection and checkboxes are blue, and code sits on a
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="gallery/dark/calendar.png">
-  <img src="gallery/light/calendar.png" alt="A week of studio events in an hour grid, with a quiet grey frame around it.">
+  <img src="gallery/light/calendar.png" alt="A week of plans and focus blocks in an hour grid, with a quiet grey frame around it.">
 </picture>
 
 Plugin pages, sidebars and controls take the theme's greys, type, blue accent and small corners, so a plugin such as Calendar sits in the same frame as your notes. Panes are set apart by tone instead of lines.
